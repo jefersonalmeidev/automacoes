@@ -23,7 +23,7 @@ public class Application {
             writeLog(exception.getMessage());
         }
 
-        return new Exception("Problema ao ler as variaveis de ambiente. Veja se o Rquivo existe").toString();
+        return new Exception("Problema ao ler as variaveis de ambiente. Veja se o arquivo existe").toString();
     }
 
 
